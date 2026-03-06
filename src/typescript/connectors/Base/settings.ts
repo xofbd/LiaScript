@@ -2,7 +2,7 @@ import * as Lia from '../../liascript/types/lia.d'
 
 const defaultSettings: Lia.Settings = {
   table_of_contents: window.innerWidth > 768,
-  mode: Lia.Mode.Textbook,
+  mode: Lia.Mode.Presentation,
   theme: 'default',
   light: true,
   editor: 'dreamweaver',
